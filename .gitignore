@@ -1,0 +1,29 @@
+# The .gitignore file tells Git which files or folders to ignore in your project.
+# This prevents unnecessary or sensitive files from being tracked and uploaded to GitHub.
+
+# --- Operating System Files ---
+# These are files created by Windows or macOS that aren't part of your project.
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Development Tools ---
+# If you use VS Code, you might want to ignore its local settings folder.
+.vscode/
+
+# --- Dependency Folders ---
+# Even though this is a simple HTML project, if you later add "npm" packages,
+# this folder can get very large and should never be uploaded.
+node_modules/
+
+# --- Local Logs ---
+# Files that record errors or activity should usually be ignored.
+*.log
+npm-debug.log*
+
+# --- Temporary Files ---
+# Any files ending in .tmp or .temp
+*.tmp
+*.temp
+temp/
+tmp/
