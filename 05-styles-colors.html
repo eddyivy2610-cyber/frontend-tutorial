@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>05. Styles & Colors</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="btn btn-outline" style="font-size: 0.8rem;">&larr; Back to Hub</a>
+        <h2>05. Styles & Colors</h2>
+        <p>Introduction to HTML styling, Colors, and CSS.</p>
+    </header>
+
+    <main>
+        <!-- HTML Styles (Inline Styles) -->
+        <section class="tutorial-section">
+            <h3>HTML Styles (Inline)</h3>
+            <p>You can add styles directly to an element using the <code>style</code> attribute.</p>
+            <div class="card">
+                <p style="color:red;">This is a red paragraph.</p>
+                <p style="font-size:30px;">This is a large paragraph.</p>
+                <p style="background-color:rgba(99, 102, 241, 0.2); padding: 10px; border-radius: 5px;">This paragraph has a background color.</p>
+            </div>
+        </section>
+
+        <!-- HTML Colors -->
+        <section class="tutorial-section">
+            <h3>HTML Colors</h3>
+            <p>HTML supports color names, RGB, HEX, and HSL values.</p>
+            <div class="grid" style="grid-template-columns: repeat(2, 1fr);">
+                <div class="example-box" style="background-color: DodgerBlue; color: white;">Color Name: DodgerBlue</div>
+                <div class="example-box" style="background-color: #ff6347; color: white;">HEX: #ff6347 (Tomato)</div>
+                <div class="example-box" style="background-color: rgb(60, 179, 113); color: white;">RGB: (60, 179, 113)</div>
+                <div class="example-box" style="background-color: hsl(9, 100%, 64%); color: white;">HSL: (9, 100%, 64%)</div>
+            </div>
+        </section>
+
+        <!-- HTML CSS: Three Ways -->
+        <section class="tutorial-section">
+            <h3>HTML CSS (Three Ways)</h3>
+            <p>There are three ways to insert CSS into HTML:</p>
+            <div class="card">
+                <ul>
+                    <li><strong>Inline CSS:</strong> Using the <code>style</code> attribute inside HTML elements.</li>
+                    <li><strong>Internal CSS:</strong> Using a <code>&lt;style&gt;</code> element in the <code>&lt;head&gt;</code> section.</li>
+                    <li><strong>External CSS:</strong> Using a <code>&lt;link&gt;</code> element to link to an external CSS file.</li>
+                </ul>
+            </div>
+            
+            <p class="note"><strong>Best Practice:</strong> Always use <strong>External CSS</strong> (like our <code>styles.css</code>) for better project organization!</p>
+        </section>
+    </main>
+
+    <nav class="nav-links">
+        <a href="04-links-images.html" class="btn btn-outline">&larr; Links & Images</a>
+        <a href="06-layout-blocks.html" class="btn">Next: Layout & Blocks &rarr;</a>
+    </nav>
+</body>
+</html>

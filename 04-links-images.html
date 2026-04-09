@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- HTML Favicon: Linked in the head -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>04. Links & Images</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="btn btn-outline" style="font-size: 0.8rem;">&larr; Back to Hub</a>
+        <h2>04. Links & Images</h2>
+        <p>Connecting pages and adding visual content.</p>
+    </header>
+
+    <main>
+        <!-- HTML Links -->
+        <section class="tutorial-section">
+            <h3>HTML Links</h3>
+            <p>Links are defined with the <code>&lt;a&gt;</code> tag.</p>
+            <div class="card">
+                <p>A link to an external website: <a href="https://www.google.com" target="_blank">Google</a></p>
+                <p>A link to another page in this tutorial: <a href="01-fundamentals.html">Chapter 1</a></p>
+            </div>
+            <p class="note"><strong>Attribute:</strong> <code>target="_blank"</code> opens the link in a new tab.</p>
+        </section>
+
+        <!-- HTML Images -->
+        <section class="tutorial-section">
+            <h3>HTML Images</h3>
+            <p>Images are defined with the <code>&lt;img&gt;</code> tag. It is an empty tag (it contains attributes only, and has no closing tag).</p>
+            
+            <div class="example-box" style="text-align: center;">
+                <!-- Placeholder for the user -->
+                <div style="border: 2px dashed var(--border); padding: 2rem; border-radius: 1rem; color: var(--text-muted);">
+                    [ IMAGE PLACEHOLDER ]<br>
+                    Add your image file here and update the src attribute below.
+                </div>
+                <p style="margin-top: 1rem;">Example Syntax:</p>
+                <code style="display:block; padding: 0.5rem;">&lt;img src="image.jpg" alt="Description" style="width:100%;"&gt;</code>
+            </div>
+
+            <p class="note"><strong>Alt Attribute:</strong> Always include the <code>alt</code> attribute for accessibility! It describes the image for screen readers.</p>
+        </section>
+
+        <!-- HTML Favicon -->
+        <section class="tutorial-section">
+            <h3>HTML Favicon</h3>
+            <p>A favicon is a small image displayed next to the page title in the browser tab.</p>
+            <div class="card">
+                <p>To add a favicon, insert this inside your <code>&lt;head&gt;</code>:</p>
+                <code>&lt;link rel="icon" type="image/x-icon" href="/favicon.ico"&gt;</code>
+            </div>
+        </section>
+    </main>
+
+    <nav class="nav-links">
+        <a href="03-lists.html" class="btn btn-outline">&larr; Lists</a>
+        <a href="05-styles-colors.html" class="btn">Next: Styles & Colors &rarr;</a>
+    </nav>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>06. Layout & Blocks</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .block-example { background: rgba(255, 255, 255, 0.1); border: 2px solid var(--primary); margin: 10px 0; padding: 10px; }
+        .inline-example { border: 2px solid var(--accent); padding: 2px 5px; color: var(--accent); }
+        #unique-element { background: linear-gradient(to right, #4f46e5, #0ea5e9); padding: 1rem; border-radius: 0.5rem; color: white; font-weight: bold; }
+        .feature-box { border-left: 5px solid gold; padding-left: 1rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="btn btn-outline" style="font-size: 0.8rem;">&larr; Back to Hub</a>
+        <h2>06. Layout & Blocks</h2>
+        <p>Understanding how elements occupy space and how to identify them.</p>
+    </header>
+
+    <main>
+        <!-- Block vs Inline -->
+        <section class="tutorial-section">
+            <h3>Block & Inline Elements</h3>
+            <p>Every HTML element has a default display value, depending on what type of element it is.</p>
+            
+            <div class="card">
+                <h4>Block-level Elements</h4>
+                <p>Always starts on a new line and takes up the full width available.</p>
+                <div class="block-example">I am a <code>&lt;div&gt;</code> (Block)</div>
+                <div class="block-example">I am another <code>&lt;div&gt;</code></div>
+                
+                <h4 style="margin-top:2rem;">Inline Elements</h4>
+                <p>Does not start on a new line and only takes up as much width as necessary.</p>
+                <p>Example: <span class="inline-example">I am a <code>&lt;span&gt;</code> (Inline)</span> inside a paragraph.</p>
+            </div>
+        </section>
+
+        <!-- Div Element -->
+        <section class="tutorial-section">
+            <h3>The HTML Div Element</h3>
+            <p>The <code>&lt;div&gt;</code> element is often used as a container for other HTML elements.</p>
+            <div class="example-box">
+                <pre><code>&lt;div class="container"&gt;
+  &lt;h2&gt;Heading&lt;/h2&gt;
+  &lt;p&gt;Paragraph&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+            </div>
+        </section>
+
+        <!-- Classes vs ID -->
+        <section class="tutorial-section">
+            <h3>HTML Classes vs. ID</h3>
+            <p><strong>Classes</strong> are used to define equal styles for elements with the same class name. <strong>IDs</strong> are used to specify a unique style for a single element.</p>
+            
+            <div class="card">
+                <p class="feature-box">I have a class called "feature-box".</p>
+                <p class="feature-box">I also have the same class.</p>
+                <br>
+                <div id="unique-element">I have a unique ID called "unique-element".</div>
+            </div>
+            
+            <p class="note"><strong>Rule:</strong> You can use a class on multiple elements, but an ID must be <strong>unique</strong> within the page!</p>
+        </section>
+    </main>
+
+    <nav class="nav-links">
+        <a href="05-styles-colors.html" class="btn btn-outline">&larr; Styles & Colors</a>
+        <a href="07-structure-code.html" class="btn">Next: Structure & Code &rarr;</a>
+    </nav>
+</body>
+</html>

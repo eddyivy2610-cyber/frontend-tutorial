@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- HTML Head: More than just a title -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML Tutorial Chapter 08">
+    <title>10. Advanced Basics</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- HTML JavaScript: External Linking -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="btn btn-outline" style="font-size: 0.8rem;">&larr; Back to Hub</a>
+        <h2>10. Advanced Basics</h2>
+        <p>Buttons, Iframes, File Paths, and the Head section.</p>
+    </header>
+
+    <main>
+        <!-- HTML Buttons -->
+        <section class="tutorial-section">
+            <h3>HTML Buttons</h3>
+            <p>Buttons are clickable elements often used in forms or for triggering actions with JavaScript.</p>
+            <div class="card">
+                <button type="button" class="btn" onclick="alert('Button Clicked!')">Click Me!</button>
+                <p style="margin-top:1rem;">Example Syntax:</p>
+                <code>&lt;button type="button" onclick="alert('Hello!')"&gt;Click Me!&lt;/button&gt;</code>
+            </div>
+        </section>
+
+        <!-- HTML JavaScript: Inline and Linking -->
+        <section class="tutorial-section">
+            <h3>HTML JavaScript</h3>
+            <p>JavaScript can be added directly to an element (inline) or linked as an external file.</p>
+            <div class="example-box">
+                <p><strong>Inline usage (like the button above):</strong> <code>onclick="alert(...)"</code></p>
+                <p><strong>Linking a file:</strong> <code>&lt;script src="script.js"&gt;&lt;/script&gt;</code></p>
+            </div>
+            <p class="note">Most JavaScript is kept in separate <code>.js</code> files to keep the HTML clean.</p>
+        </section>
+
+        <!-- HTML Iframes -->
+        <section class="tutorial-section">
+            <h3>HTML Iframes</h3>
+            <p>An iframe is used to display a web page within a web page.</p>
+            <div class="card">
+                <p>Example Syntax:</p>
+                <code>&lt;iframe src="URL" title="description"&gt;&lt;/iframe&gt;</code>
+            </div>
+        </section>
+
+        <!-- HTML File Paths -->
+        <section class="tutorial-section">
+            <h3>HTML File Paths</h3>
+            <p>File paths describe where a file is located in a website's folder structure.</p>
+            <div class="card">
+                <ul>
+                    <li><strong>Absolute Path:</strong> <code>https://example.com/image.png</code></li>
+                    <li><strong>Relative Page Path:</strong> <code>image.png</code> (same folder)</li>
+                    <li><strong>Relative Folder Path:</strong> <code>images/image.png</code> (in a subfolder)</li>
+                    <li><strong>Up one level:</strong> <code>../image.png</code></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- HTML Head Section -->
+        <section class="tutorial-section">
+            <h3>The HTML Head Section</h3>
+            <p>The <code>&lt;head&gt;</code> element is a container for metadata (data about data) and is placed between the <code>&lt;html&gt;</code> tag and the <code>&lt;body&gt;</code> tag.</p>
+            <div class="example-box">
+                <ul>
+                    <li><code>&lt;title&gt;</code>: Defines the document title.</li>
+                    <li><code>&lt;style&gt;</code>: Internal CSS styles.</li>
+                    <li><code>&lt;meta&gt;</code>: Keywords, description, author, viewport.</li>
+                    <li><code>&lt;link&gt;</code>: Links to external CSS.</li>
+                    <li><code>&lt;script&gt;</code>: Links to JavaScript.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <nav class="nav-links">
+        <a href="09-forms.html" class="btn btn-outline">&larr; Forms</a>
+        <a href="index.html" class="btn">Finish Tutorial!</a>
+    </nav>
+</body>
+</html>

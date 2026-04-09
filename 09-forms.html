@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>09. HTML Forms</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="btn btn-outline" style="font-size: 0.8rem;">&larr; Back to Hub</a>
+        <h2>09. HTML Forms</h2>
+        <p>Collecting input from the user.</p>
+    </header>
+
+    <main>
+        <!-- HTML Forms Basics -->
+        <section class="tutorial-section">
+            <h3>Basic Form Structure</h3>
+            <p>An HTML form is used to collect user input. The <code>&lt;form&gt;</code> element is a container for different types of input elements.</p>
+            <div class="card">
+                <form onsubmit="event.preventDefault(); alert('Form submitted!');">
+                    <div style="margin-bottom:1rem;">
+                        <label for="fname">First Name:</label><br>
+                        <input type="text" id="fname" name="fname" placeholder="Enter name" style="padding:0.5rem; border-radius:0.3rem; border:1px solid var(--border); background:var(--bg); color:white; width:100%;">
+                    </div>
+                    <div style="margin-bottom:1rem;">
+                        <label for="email">Email:</label><br>
+                        <input type="email" id="email" name="email" placeholder="Enter email" style="padding:0.5rem; border-radius:0.3rem; border:1px solid var(--border); background:var(--bg); color:white; width:100%;">
+                    </div>
+                    <button type="submit" class="btn">Submit</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- HTML Form Elements -->
+        <section class="tutorial-section">
+            <h3>Common Form Elements</h3>
+            <p>Besides text inputs, there are textareas, select menus, and checkboxes.</p>
+            <div class="card">
+                <label>Message:</label><br>
+                <textarea rows="4" style="padding:0.5rem; border-radius:0.3rem; border:1px solid var(--border); background:var(--bg); color:white; width:100%; margin-bottom:1rem;"></textarea>
+                
+                <label>Choose a car:</label><br>
+                <select style="padding:0.5rem; border-radius:0.3rem; border:1px solid var(--border); background:var(--bg); color:white; width:100%; margin-bottom:1rem;">
+                    <option value="volvo">Volvo</option>
+                    <option value="saab">Saab</option>
+                    <option value="fiat">Fiat</option>
+                </select>
+                
+                <input type="checkbox" id="terms" name="terms">
+                <label for="terms"> I agree to the terms</label>
+            </div>
+        </section>
+
+        <!-- HTML Media Basics -->
+        <section class="tutorial-section">
+            <h3>HTML Media (Video & Audio)</h3>
+            <p>You can embed videos and sound files directly into your pages.</p>
+            <div class="example-box">
+                <p><strong>Video Example:</strong></p>
+                <code>&lt;video controls width="100%"&gt;&lt;source src="video.mp4" type="video/mp4"&gt;&lt;/video&gt;</code>
+                
+                <p style="margin-top:1rem;"><strong>Audio Example:</strong></p>
+                <code>&lt;audio controls&gt;&lt;source src="audio.mp3" type="audio/mpeg"&gt;&lt;/audio&gt;</code>
+            </div>
+            <p class="note">The <code>controls</code> attribute adds play, pause, and volume buttons.</p>
+        </section>
+    </main>
+
+    <nav class="nav-links">
+        <a href="08-tables.html" class="btn btn-outline">&larr; Tables</a>
+        <a href="10-advanced-basics.html" class="btn">Next: Advanced Basics &rarr;</a>
+    </nav>
+</body>
+</html>

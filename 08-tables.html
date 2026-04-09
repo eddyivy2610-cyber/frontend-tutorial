@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>08. HTML Tables</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="btn btn-outline" style="font-size: 0.8rem;">&larr; Back to Hub</a>
+        <h2>08. HTML Tables</h2>
+        <p>Organize and display data in a grid format.</p>
+    </header>
+
+    <main>
+        <!-- HTML Tables Basics -->
+        <section class="tutorial-section">
+            <h3>Table Structure</h3>
+            <p>An HTML table is defined with the <code>&lt;table&gt;</code> tag. Each row is defined with <code>&lt;tr&gt;</code>. Headers are <code>&lt;th&gt;</code> and data cells are <code>&lt;td&gt;</code>.</p>
+            
+            <div class="card">
+                <table>
+                    <tr>
+                        <th>Topic</th>
+                        <th>Tag</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td>Table</td>
+                        <td><code>&lt;table&gt;</code></td>
+                        <td>Main container</td>
+                    </tr>
+                    <tr>
+                        <td>Row</td>
+                        <td><code>&lt;tr&gt;</code></td>
+                        <td>Table Row</td>
+                    </tr>
+                    <tr>
+                        <td>Header</td>
+                        <td><code>&lt;th&gt;</code></td>
+                        <td>Table Header (Bold/Centered)</td>
+                    </tr>
+                    <tr>
+                        <td>Data</td>
+                        <td><code>&lt;td&gt;</code></td>
+                        <td>Table Data cell</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- HTML Table Styling -->
+        <section class="tutorial-section">
+            <h3>Styling Tables</h3>
+            <p>Tables can be styled with CSS to add borders, padding, and hover effects.</p>
+            <div class="example-box">
+                <pre><code>table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}</code></pre>
+            </div>
+            <p class="note"><strong>Tip:</strong> Use <code>border-collapse: collapse;</code> to combine cell borders into a single border line.</p>
+        </section>
+    </main>
+
+    <nav class="nav-links">
+        <a href="07-structure-code.html" class="btn btn-outline">&larr; Structure & Code</a>
+        <a href="09-forms.html" class="btn">Next: Forms &rarr;</a>
+    </nav>
+</body>
+</html>

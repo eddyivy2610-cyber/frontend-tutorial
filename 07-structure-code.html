@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- HTML Responsive: The Viewport Meta Tag -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>07. Structure & Code</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .semantic-demo { display: grid; grid-template-areas: "h h h" "n m s" "f f f"; gap: 10px; margin: 1rem 0; }
+        .semantic-box { padding: 10px; border: 1px dashed var(--accent); text-align: center; font-size: 0.8rem; }
+        header.semantic-box { grid-area: h; }
+        nav.semantic-box { grid-area: n; }
+        main.semantic-box { grid-area: m; }
+        aside.semantic-box { grid-area: s; }
+        footer.semantic-box { grid-area: f; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="btn btn-outline" style="font-size: 0.8rem;">&larr; Back to Hub</a>
+        <h2>07. Structure & Code</h2>
+        <p>Layout, Responsiveness, Semantics, and Entities.</p>
+    </header>
+
+    <main>
+        <!-- HTML Semantics & Layout -->
+        <section class="tutorial-section">
+            <h3>HTML Semantic Elements</h3>
+            <p>A semantic element clearly describes its meaning to both the browser and the developer.</p>
+            <div class="semantic-demo">
+                <header class="semantic-box">&lt;header&gt;</header>
+                <nav class="semantic-box">&lt;nav&gt;</nav>
+                <main class="semantic-box">&lt;main&gt;</main>
+                <aside class="semantic-box">&lt;aside&gt;</aside>
+                <footer class="semantic-box">&lt;footer&gt;</footer>
+            </div>
+            <p class="note">Semantic tags help with SEO (Search Engine Optimization) and Accessibility!</p>
+        </section>
+
+        <!-- HTML Responsive -->
+        <section class="tutorial-section">
+            <h3>HTML Responsive Basics</h3>
+            <p>Responsive web design is about creating web pages that look good on all devices. In HTML, this starts with the <strong>Viewport Meta Tag</strong>.</p>
+            <div class="example-box">
+                <p>Add this inside your <code>&lt;head&gt;</code>:</p>
+                <code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code>
+            </div>
+            <p>This tells the browser how to control the page's dimensions and scaling.</p>
+        </section>
+
+        <!-- HTML Computercode -->
+        <section class="tutorial-section">
+            <h3>HTML Computercode</h3>
+            <p>Use <code>&lt;code&gt;</code> for short snippets and <code>&lt;pre&gt;</code> for formatted blocks.</p>
+            <div class="card">
+                <p>Example inline: <code>var x = 10;</code></p>
+                <p>Example block:</p>
+                <pre style="background:var(--code-bg); padding:1rem; border-radius:0.5rem; color:#fca5a5;">
+function hello() {
+  console.log("Hello World");
+}
+                </pre>
+            </div>
+        </section>
+
+        <!-- HTML Entities -->
+        <section class="tutorial-section">
+            <h3>HTML Entities</h3>
+            <p>Symbols and reserved characters are replaced with entities to avoid confusing the browser.</p>
+            <div class="card">
+                <table style="width:100%;">
+                    <tr><th>Char</th><th>Entity</th><th>Description</th></tr>
+                    <tr><td>&lt;</td><td><code>&amp;lt;</code></td><td>Less than</td></tr>
+                    <tr><td>&gt;</td><td><code>&amp;gt;</code></td><td>Greater than</td></tr>
+                    <tr><td>&amp;</td><td><code>&amp;amp;</code></td><td>Ampersand</td></tr>
+                    <tr><td>&copy;</td><td><code>&amp;copy;</code></td><td>Copyright</td></tr>
+                    <tr><td>&nbsp;</td><td><code>&amp;nbsp;</code></td><td>Non-breaking space</td></tr>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <nav class="nav-links">
+        <a href="06-layout-blocks.html" class="btn btn-outline">&larr; Layout & Blocks</a>
+        <a href="08-tables.html" class="btn">Next: Tables &rarr;</a>
+    </nav>
+</body>
+</html>

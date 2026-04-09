@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!-- HTML Basic: The first line is the Document Type Declaration -->
+<html lang="en">
+<head>
+    <!-- HTML Page Title: Displayed in the browser tab -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>01. HTML Fundamentals</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="btn btn-outline" style="font-size: 0.8rem;">&larr; Back to Hub</a>
+        <h2>01. HTML Fundamentals</h2>
+        <p>Learn the core building blocks of every web page.</p>
+    </header>
+
+    <main>
+        <!-- HTML Basic: The Basic Structure -->
+        <section class="tutorial-section">
+            <h3>Basic HTML Structure</h3>
+            <p>Every HTML document starts with a <code>&lt;!DOCTYPE html&gt;</code> declaration and contains <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, and <code>&lt;body&gt;</code> tags.</p>
+            
+            <div class="example-box">
+                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;title&gt;My Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Content goes here --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+            <p class="note"><strong>HTML Comments:</strong> Notice the <code>&lt;!-- --&gt;</code>? That's how we add notes in the code that the browser ignores.</p>
+        </section>
+
+        <!-- HTML Elements: Concept of Tag/Content/Tag -->
+        <section class="tutorial-section">
+            <h3>HTML Elements</h3>
+            <p>An HTML element is defined by a start tag, some content, and an end tag.</p>
+            <div class="card">
+                <p>Example: <code>&lt;h1&gt;My Heading&lt;/h1&gt;</code></p>
+                <ul>
+                    <li><strong>Start Tag:</strong> <code>&lt;h1&gt;</code></li>
+                    <li><strong>Content:</strong> My Heading</li>
+                    <li><strong>End Tag:</strong> <code>&lt;/h1&gt;</code></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- HTML Attributes: Extra info for elements -->
+        <section class="tutorial-section">
+            <h3>HTML Attributes</h3>
+            <p>Attributes provide additional information about elements. They are always specified in the start tag.</p>
+            <div class="example-box">
+                <pre><code>&lt;a href="https://www.google.com" title="Search"&gt;Go to Google&lt;/a&gt;</code></pre>
+            </div>
+            <p>In this example, <code>href</code> and <code>title</code> are attributes of the <code>&lt;a&gt;</code> tag.</p>
+        </section>
+    </main>
+
+    <nav class="nav-links">
+        <a href="index.html" class="btn btn-outline">Back to Hub</a>
+        <a href="02-text-basics.html" class="btn">Next: Text Basics &rarr;</a>
+    </nav>
+</body>
+</html>
