@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Foundations | Modern Frontend Tutorial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-light: #818cf8;
+            --bg: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #10b981;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 4rem;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: linear-gradient(to right, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .lesson-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            margin-bottom: 2rem;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: var(--primary-light);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 24px;
+            background: var(--primary);
+            border-radius: 4px;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .code-block {
+            background: #000000;
+            padding: 1.5rem;
+            border-radius: 12px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.95rem;
+            color: #d1d5db;
+            position: relative;
+            margin: 1.5rem 0;
+            border-left: 4px solid var(--primary);
+        }
+
+        .code-block code {
+            display: block;
+            white-space: pre-wrap;
+        }
+
+        .tag { color: #f472b6; }
+        .attr { color: #fbbf24; }
+        .val { color: #34d399; }
+        .comment { color: #6b7280; font-style: italic; }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.3);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 20px 25px -5px rgba(99, 102, 241, 0.4);
+            background: var(--primary-light);
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 2rem;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Interactive Example Area */
+        .tutorial-example {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 16px;
+            margin: 2rem 0;
+        }
+
+        .practice-box {
+            padding: 20px;
+            background: white;
+            color: black;
+            border-radius: 8px;
+            text-align: center;
+            transition: all 0.5s;
+        }
+
+        .highlight-text {
+            color: var(--primary);
+            font-weight: 800;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CSS Foundations</h1>
+            <p>Mastering the basics of web styling.</p>
+        </header>
+
+        <div class="lesson-card">
+            <section id="syntax">
+                <h2>1. CSS Syntax</h2>
+                <p>A CSS rule-set consists of a selector and a declaration block.</p>
+                <div class="code-block">
+                    <code><span class="comment">/* Selector { Property: Value; } */</span>
+<span class="tag">h1</span> {
+    <span class="attr">color</span>: <span class="val">blue</span>;
+    <span class="attr">font-size</span>: <span class="val">12px</span>;
+}</code>
+                </div>
+                <p>The <span class="highlight-text">selector</span> points to the HTML element you want to style. The <span class="highlight-text">declaration block</span> contains one or more declarations separated by semicolons.</p>
+            </section>
+
+            <section id="selectors">
+                <h2>2. CSS Selectors</h2>
+                <p>Selectors are used to "find" (or select) the HTML elements you want to style.</p>
+                <div class="code-block">
+                    <code><span class="comment">/* Element Selector */</span>
+<span class="tag">p</span> { <span class="attr">text-align</span>: <span class="val">center</span>; }
+
+<span class="comment">/* ID Selector */</span>
+<span class="tag">#unique-element</span> { <span class="attr">background-color</span>: <span class="val">yellow</span>; }
+
+<span class="comment">/* Class Selector */</span>
+<span class="tag">.content-box</span> { <span class="attr">color</span>: <span class="val">red</span>; }</code>
+                </div>
+            </section>
+
+            <section id="howto">
+                <h2>3. How to Add CSS</h2>
+                <p>There are three ways of inserting a style sheet:</p>
+                <ul>
+                    <li><strong>External CSS:</strong> With an external style sheet, you can change the look of an entire website by changing just one file! (Recommended)</li>
+                    <li><strong>Internal CSS:</strong> Used if one single HTML page has a unique style. Defined inside the <code>&lt;style&gt;</code> element, inside the head section.</li>
+                    <li><strong>Inline CSS:</strong> Used to apply a unique style for a single element.</li>
+                </ul>
+            </section>
+
+            <div class="nav-links">
+                <div></div>
+                <a href="02-colors-backgrounds.html" class="btn">Next: Colors & Backgrounds →</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

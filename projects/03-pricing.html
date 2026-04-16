@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 03 | Comparison Pricing Table</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .pricing-table-container { overflow-x: auto; margin-top: 2rem; }
+        .highlight { background: rgba(99, 102, 241, 0.1); }
+        .feature-icon { color: var(--accent); margin-right: 0.5rem; }
+        .price-tag { font-size: 1.5rem; font-weight: bold; color: var(--accent); }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="btn btn-outline" style="font-size: 0.8rem;">&larr; Back to Projects</a>
+        <h1>Simple Pricing Plans</h1>
+        <p>Choose the perfect plan for your learning journey.</p>
+    </header>
+
+    <main class="pricing-table-container">
+        <table class="card" style="border-collapse: separate; border-spacing: 0;">
+            <thead>
+                <tr>
+                    <th style="background: transparent; border: none; font-size: 1.2rem; color: var(--text);">Features</th>
+                    <th style="border-radius: 1rem 0 0 0;">Basic</th>
+                    <th class="highlight">Pro</th>
+                    <th style="border-radius: 0 1rem 0 0;">Enterprise</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Monthly Cost</td>
+                    <td><span class="price-tag">$0</span></td>
+                    <td class="highlight"><span class="price-tag">$19</span></td>
+                    <td><span class="price-tag">$49</span></td>
+                </tr>
+                <tr>
+                    <td>Access to Lessons</td>
+                    <td>All Basics</td>
+                    <td class="highlight">All Content</td>
+                    <td>All Content</td>
+                </tr>
+                <tr>
+                    <td>Live Workshops</td>
+                    <td>None</td>
+                    <td class="highlight">Weekly</td>
+                    <td>Daily</td>
+                </tr>
+                <tr>
+                    <td>Direct Mentoring</td>
+                    <td>None</td>
+                    <td class="highlight">2 hours/mo</td>
+                    <td>Unlimited</td>
+                </tr>
+                <tr>
+                    <td>Project Reviews</td>
+                    <td>Community</td>
+                    <td class="highlight">Expert</td>
+                    <td>Priority Expert</td>
+                </tr>
+                <tr>
+                    <td>Custom Domain</td>
+                    <td>No</td>
+                    <td class="highlight">Yes</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;">Start Free</a></td>
+                    <td class="highlight"><a href="#" class="btn" style="padding: 0.5rem 1rem;">Try Pro</a></td>
+                    <td><a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;">Contact Sales</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <p style="text-align: center; margin-top: 2rem; color: var(--text-muted);">* All plans include 30-day money-back guarantee.</p>
+
+    <footer style="margin-top: 3rem; text-align: center;">
+        <a href="02-registration.html" class="btn btn-outline">&larr; Registration Form</a>
+        <a href="04-movie-card.html" class="btn">Next: Movie Card &rarr;</a>
+    </footer>
+</body>
+</html>

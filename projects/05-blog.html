@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 05 | Semantic Blog Article</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .blog-container { display: grid; grid-template-columns: 3fr 1fr; gap: 3rem; margin-top: 2rem; }
+        article h1 { font-size: 3rem; }
+        .article-meta { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2rem; }
+        .hero-image { width: 100%; border-radius: 1rem; margin-bottom: 2rem; }
+        .drop-cap { float: left; font-size: 4rem; line-height: 1; font-weight: bold; margin-right: 0.5rem; color: var(--primary); }
+        aside { border-left: 1px solid var(--border); padding-left: 1.5rem; }
+        .sidebar-section { margin-bottom: 2.5rem; }
+        .related-link { display: block; margin-bottom: 0.5rem; text-decoration: none; color: var(--accent); }
+        .related-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="btn btn-outline" style="font-size: 0.8rem;">&larr; Back to Projects</a>
+        <p>Featured Project: Advanced Semantics</p>
+    </header>
+
+    <div class="blog-container">
+        <!-- Main Article -->
+        <article>
+            <div class="article-meta">Published on April 9, 2026 • 8 min read</div>
+            <h1>The Future of Web Development</h1>
+            
+            <figure>
+                <img src="../placeholder.png" alt="Concept art of modern web" class="hero-image">
+                <figcaption style="text-align: center; font-style: italic; color: var(--text-muted);">Illustration showing interconnected web technologies in 2026.</figcaption>
+            </figure>
+
+            <section>
+                <p><span class="drop-cap">A</span>s we navigate through the mid-2020s, the landscape of the web continues to evolve at a breakneck pace. From the rise of AI-driven interfaces to the resurgence of server-side simplicity, developers are constantly adapting to new paradigms.</p>
+                
+                <p>One of the most significant shifts has been the return to semantic HTML. While frameworks come and go, the underlying structure of the web remains the single most important factor for accessibility and search engine performance.</p>
+                
+                <h3>Key Trends for 2026</h3>
+                <ul>
+                    <li><strong>AI Integration</strong>: Seamless LLM interactions within standard web components.</li>
+                    <li><strong>Performance-First</strong>: Continued focus on core web vitals and carbon-conscious development.</li>
+                    <li><strong>WebAssembly</strong>: Bringing heavy computing tasks directly into the browser.</li>
+                </ul>
+
+                <blockquote>
+                    "The web is for everyone. When we build with semantics in mind, we build for the future."
+                </blockquote>
+            </section>
+        </article>
+
+        <!-- Sidebar -->
+        <aside>
+            <div class="sidebar-section">
+                <h3>About the Author</h3>
+                <p>Jane Doe is a senior architect at WebCorp, specializing in accessible design systems and performance optimization.</p>
+                <a href="#" class="btn btn-outline" style="width: 100%; text-align: center;">Follow Jane</a>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>Subscribe</h3>
+                <form onsubmit="event.preventDefault(); alert('Subscribed!');">
+                    <input type="email" placeholder="Email address" class="btn btn-outline" style="width: 100%; margin-bottom: 0.5rem; text-align: left; background: var(--bg);">
+                    <button type="submit" class="btn" style="width: 100%;">Join Newsletter</button>
+                </form>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>Related Articles</h3>
+                <a href="#" class="related-link">Mastering CSS Grid</a>
+                <a href="#" class="related-link">A Guide to Accessible Forms</a>
+                <a href="#" class="related-link">JavaScript Best Practices</a>
+            </div>
+        </aside>
+    </div>
+
+    <footer style="margin-top: 5rem; text-align: center; border-top: 1px solid var(--border); padding-top: 2rem;">
+        <a href="04-movie-card.html" class="btn btn-outline">&larr; Movie Card Project</a>
+        <a href="index.html" class="btn">Back to Project Hub &rarr;</a>
+    </footer>
+</body>
+</html>

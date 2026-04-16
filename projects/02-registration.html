@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 02 | Community Registration</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .form-container { max-width: 600px; margin: 0 auto; }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; color: var(--accent); font-weight: 600; }
+        .input-control { width: 100%; padding: 0.75rem; background: var(--bg); border: 1px solid var(--border); border-radius: 0.5rem; color: white; transition: border-color 0.2s; }
+        .input-control:focus { border-color: var(--primary); outline: none; }
+        .checkbox-group { display: flex; align-items: center; gap: 0.5rem; margin-top: 1rem; }
+        .radio-options { display: flex; gap: 2rem; margin-top: 0.5rem; }
+        .radio-options label { font-weight: normal; color: var(--text); }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="btn btn-outline" style="font-size: 0.8rem;">&larr; Back to Projects</a>
+        <h1>Community Join Form</h1>
+        <p>Complete your profile to join our developer community.</p>
+    </header>
+
+    <main class="form-container">
+        <form class="card" onsubmit="event.preventDefault(); alert('Registration Successful!');">
+            <!-- Basic Info -->
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" class="input-control" required placeholder="e.g. coder123">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" class="input-control" required placeholder="name@domain.com">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" class="input-control" required placeholder="Min 8 characters">
+            </div>
+
+            <!-- Profile Info -->
+            <div class="form-group">
+                <label>Developer Level</label>
+                <div class="radio-options">
+                    <label><input type="radio" name="level" value="junior"> Junior</label>
+                    <label><input type="radio" name="level" value="mid"> Mid-Level</label>
+                    <label><input type="radio" name="level" value="senior"> Senior</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="track">Primary Learning Track</label>
+                <select id="track" class="input-control">
+                    <option value="frontend">Frontend Development</option>
+                    <option value="backend">Backend Development</option>
+                    <option value="fullstack">Full Stack</option>
+                    <option value="mobile">Mobile Apps</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="bio">Short Bio</label>
+                <textarea id="bio" class="input-control" rows="4" placeholder="Tell us about your interests..."></textarea>
+            </div>
+
+            <!-- Agreement -->
+            <div class="checkbox-group">
+                <input type="checkbox" id="newsletter" checked>
+                <label for="newsletter">Send me weekly coding tips</label>
+            </div>
+
+            <div class="checkbox-group" style="margin-bottom: 2rem;">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">I agree to the Community Guidelines</label>
+            </div>
+
+            <button type="submit" class="btn" style="width:100%;">Create Account</button>
+        </form>
+    </main>
+
+    <footer style="margin-top: 3rem; text-align: center;">
+        <a href="01-resume.html" class="btn btn-outline">&larr; Resume Project</a>
+        <a href="03-pricing.html" class="btn">Next: Pricing Table &rarr;</a>
+    </footer>
+</body>
+</html>

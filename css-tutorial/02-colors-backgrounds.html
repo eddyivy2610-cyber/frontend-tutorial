@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colors & Backgrounds | Modern Frontend Tutorial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-light: #818cf8;
+            --bg: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #10b981;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: linear-gradient(to right, #fbbf24, #f472b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .lesson-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            margin-bottom: 2rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: #fbbf24;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 24px;
+            background: #fbbf24;
+            border-radius: 4px;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .code-block {
+            background: #000000;
+            padding: 1.5rem;
+            border-radius: 12px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.95rem;
+            color: #d1d5db;
+            position: relative;
+            margin: 1.5rem 0;
+            border-left: 4px solid #fbbf24;
+        }
+
+        .code-block code {
+            display: block;
+            white-space: pre-wrap;
+        }
+
+        .tag { color: #f472b6; }
+        .attr { color: #fbbf24; }
+        .val { color: #34d399; }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: #fbbf24;
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 700;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            color: white;
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 2rem;
+        }
+
+        .swatch-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .swatch {
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: white;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .example-bg {
+            height: 200px;
+            border-radius: 16px;
+            margin: 1.5rem 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background-size: cover;
+            background-position: center;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Colors & Backgrounds</h1>
+            <p>Bringing your designs to life with vibrant visuals.</p>
+        </header>
+
+        <div class="lesson-card">
+            <section id="colors">
+                <h2>1. CSS Colors</h2>
+                <p>CSS colors can be specified using predefined color names, RGB, HEX, or HSL values.</p>
+                <div class="swatch-grid">
+                    <div class="swatch" style="background: crimson;">Crimson</div>
+                    <div class="swatch" style="background: #6366f1;">#6366f1</div>
+                    <div class="swatch" style="background: rgb(16, 185, 129);">rgb(16, 185, 129)</div>
+                    <div class="swatch" style="background: hsl(280, 80%, 60%);">hsl(280, 80%, 60%)</div>
+                </div>
+                <div class="code-block">
+                    <code><span class="tag">h1</span> { <span class="attr">color</span>: <span class="val">#6366f1</span>; }
+<span class="tag">p</span> { <span class="attr">color</span>: <span class="val">rgba(255, 255, 255, 0.8)</span>; }</code>
+                </div>
+            </section>
+
+            <section id="backgrounds">
+                <h2>2. CSS Backgrounds</h2>
+                <p>The background property is used to define the background effects for elements.</p>
+                
+                <div class="example-bg" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../placeholder.png');">
+                    <h3 style="color: white; font-size: 1.5rem;">Background Image + Overlay</h3>
+                </div>
+
+                <div class="code-block">
+                    <code><span class="tag">body</span> {
+    <span class="attr">background-color</span>: <span class="val">#0f172a</span>;
+    <span class="attr">background-image</span>: <span class="val">url("image.jpg")</span>;
+    <span class="attr">background-size</span>: <span class="val">cover</span>;
+}</code>
+                </div>
+            </section>
+
+            <div class="nav-links">
+                <a href="01-foundations.html" class="btn btn-outline">← Back to Foundations</a>
+                <a href="03-box-model.html" class="btn">Next: The Box Model →</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Units & Display | Modern Frontend Tutorial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-light: #818cf8;
+            --bg: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #22d3ee;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            font-family: 'Outfit', sans-serif;
+            background: linear-gradient(to right, #22d3ee, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .lesson-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            margin-bottom: 2rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: #22d3ee;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 24px;
+            background: #22d3ee;
+            border-radius: 4px;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .code-block {
+            background: #000000;
+            padding: 1.5rem;
+            border-radius: 12px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.95rem;
+            color: #d1d5db;
+            position: relative;
+            margin: 1.5rem 0;
+            border-left: 4px solid #22d3ee;
+        }
+
+        .code-block code {
+            display: block;
+            white-space: pre-wrap;
+        }
+
+        .tag { color: #f472b6; }
+        .attr { color: #fbbf24; }
+        .val { color: #34d399; }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            background: var(--primary-light);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid rgba(255,255,255,0.2);
+            color: white;
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 2rem;
+        }
+
+        .unit-demo {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 1.5rem 0;
+        }
+
+        .unit-box {
+            background: var(--primary);
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            color: white;
+            font-weight: 600;
+        }
+
+        .display-demo {
+            display: flex;
+            gap: 10px;
+            background: rgba(255,255,255,0.05);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin: 1.5rem 0;
+        }
+
+        .display-box {
+            background: var(--accent);
+            padding: 10px 20px;
+            border-radius: 8px;
+            color: #0f172a;
+            font-weight: 700;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Units & Display</h1>
+            <p>Understanding sizing and layout behavior.</p>
+        </header>
+
+        <div class="lesson-card">
+            <section id="units">
+                <h2>1. CSS Units</h2>
+                <p>CSS has several different units for expressing a length.</p>
+                <div class="unit-demo">
+                    <div class="unit-box" style="width: 200px;">Fixed: 200px</div>
+                    <div class="unit-box" style="width: 50%;">Relative: 50%</div>
+                    <div class="unit-box" style="width: 20rem;">Relative: 20rem</div>
+                </div>
+                <div class="code-block">
+                    <code><span class="tag">div</span> {
+    <span class="attr">width</span>: <span class="val">50%</span>;
+    <span class="attr">font-size</span>: <span class="val">1.2rem</span>;
+}</code>
+                </div>
+            </section>
+
+            <section id="display">
+                <h2>2. The Display Property</h2>
+                <p>The display property is the most important CSS property for controlling layout.</p>
+                <div class="display-demo">
+                    <span class="display-box">Inline</span>
+                    <span class="display-box">Inline</span>
+                </div>
+                <p>Common values include: <code>block</code>, <code>inline</code>, <code>inline-block</code>, <code>flex</code>, and <code>grid</code>.</p>
+                <div class="code-block">
+                    <code><span class="tag">li</span> { <span class="attr">display</span>: <span class="val">inline</span>; }
+<span class="tag">div</span> { <span class="attr">display</span>: <span class="val">block</span>; }</code>
+                </div>
+            </section>
+
+            <div class="nav-links">
+                <a href="04-text-fonts.html" class="btn btn-outline">← Back to Text</a>
+                <a href="projects/navbar.html" class="btn">Start Mini Projects →</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

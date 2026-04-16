@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Box Model | Modern Frontend Tutorial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-light: #818cf8;
+            --bg: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #10b981;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: linear-gradient(to right, #10b981, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .lesson-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            margin-bottom: 2rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: #10b981;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 24px;
+            background: #10b981;
+            border-radius: 4px;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .code-block {
+            background: #000000;
+            padding: 1.5rem;
+            border-radius: 12px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.95rem;
+            color: #d1d5db;
+            position: relative;
+            margin: 1.5rem 0;
+            border-left: 4px solid #10b981;
+        }
+
+        .code-block code {
+            display: block;
+            white-space: pre-wrap;
+        }
+
+        .tag { color: #f472b6; }
+        .attr { color: #fbbf24; }
+        .val { color: #34d399; }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            background: var(--primary-light);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid rgba(255,255,255,0.2);
+            color: white;
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 2rem;
+        }
+
+        /* Box Model Diagram */
+        .box-model-viz {
+            border: 2px dashed rgba(255,255,255,0.2);
+            padding: 40px;
+            margin: 2rem 0;
+            background: rgba(255,255,255,0.02);
+            border-radius: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .margin-label { background: #ea580c; color: white; padding: 10px; border-radius: 4px; width: 100%; text-align: center; }
+        .border-label { background: #d97706; color: white; padding: 10px; border-radius: 4px; width: 90%; text-align: center; }
+        .padding-label { background: #0891b2; color: white; padding: 10px; border-radius: 4px; width: 80%; text-align: center; }
+        .content-label { background: #059669; color: white; padding: 20px; border-radius: 4px; width: 70%; text-align: center; font-weight: bold; }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>The Box Model</h1>
+            <p>Everything in CSS is a box.</p>
+        </header>
+
+        <div class="lesson-card">
+            <section id="introduction">
+                <h2>1. What is the Box Model?</h2>
+                <p>All HTML elements can be considered as boxes. In CSS, the term "box model" is used when talking about design and layout.</p>
+                
+                <div class="box-model-viz">
+                   <div class="margin-label">Margin</div>
+                   <div class="border-label">Border</div>
+                   <div class="padding-label">Padding</div>
+                   <div class="content-label">Content</div>
+                </div>
+
+                <p>It consists of: margins, borders, padding, and the actual content.</p>
+            </section>
+
+            <section id="properties">
+                <h2>2. Propeties Explained</h2>
+                <ul>
+                    <li><strong>Content:</strong> The content of the box, where text and images appear.</li>
+                    <li><strong>Padding:</strong> Clears an area around the content. The padding is transparent.</li>
+                    <li><strong>Border:</strong> A border that goes around the padding and content.</li>
+                    <li><strong>Margin:</strong> Clears an area outside the border. The margin is transparent.</li>
+                </ul>
+                <div class="code-block">
+                    <code><span class="tag">div</span> {
+    <span class="attr">width</span>: <span class="val">300px</span>;
+    <span class="attr">padding</span>: <span class="val">25px</span>;
+    <span class="attr">border</span>: <span class="val">5px solid gray</span>;
+    <span class="attr">margin</span>: <span class="val">20px</span>;
+}</code>
+                </div>
+            </section>
+
+            <div class="nav-links">
+                <a href="02-colors-backgrounds.html" class="btn btn-outline">← Back to Colors</a>
+                <a href="04-text-fonts.html" class="btn">Next: Text & Fonts →</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

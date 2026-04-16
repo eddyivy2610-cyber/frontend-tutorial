@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 01 | Professional Resume</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .resume-header { text-align: center; margin-bottom: 2rem; }
+        .section-title { border-bottom: 2px solid var(--primary); padding-bottom: 0.5rem; margin-top: 2rem; }
+        .contact-info { display: flex; justify-content: center; gap: 2rem; color: var(--accent); }
+        .experience-item { margin-bottom: 1.5rem; }
+        .job-meta { display: flex; justify-content: space-between; color: var(--text-muted); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="btn btn-outline" style="font-size: 0.8rem;">&larr; Back to Projects</a>
+        <div class="resume-header">
+            <h1>Jane Doe</h1>
+            <p>Full Stack Web Developer</p>
+            <div class="contact-info">
+                <span>Email: jane@example.com</span>
+                <span>Portolio: janedoe.dev</span>
+                <span>LinkedIn: /in/janedoe</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Summary -->
+        <section>
+            <h2 class="section-title">Professional Summary</h2>
+            <p>Passionate developer with 5+ years of experience building scalable web applications. Expert in HTML, CSS, and modern JavaScript frameworks.</p>
+        </section>
+
+        <!-- Experience -->
+        <section>
+            <h2 class="section-title">Work Experience</h2>
+            
+            <div class="experience-item">
+                <div class="job-meta">
+                    <h3>Senior Developer @ Tech Corp</h3>
+                    <span>2020 - Present</span>
+                </div>
+                <ul>
+                    <li>Led a team of 5 developers to rebuild the company's core platform.</li>
+                    <li>Improved page load speeds by 40% through efficient HTML/CSS optimization.</li>
+                    <li>Mentored junior developers on semantic HTML and accessibility best practices.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="job-meta">
+                    <h3>Junior Developer @ Web Studio</h3>
+                    <span>2018 - 2020</span>
+                </div>
+                <ul>
+                    <li>Developed responsive landing pages for various client projects.</li>
+                    <li>Maintained and updated legacy codebases for over 20 active clients.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section>
+            <h2 class="section-title">Education</h2>
+            <div class="job-meta">
+                <h3>B.S. in Computer Science</h3>
+                <span>University of Technology, 2018</span>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section>
+            <h2 class="section-title">Skills</h2>
+            <div class="card" style="display: flex; flex-wrap: wrap; gap: 1rem;">
+                <span class="btn btn-outline" style="padding: 5px 10px; cursor: default;">HTML5</span>
+                <span class="btn btn-outline" style="padding: 5px 10px; cursor: default;">CSS3</span>
+                <span class="btn btn-outline" style="padding: 5px 10px; cursor: default;">JavaScript</span>
+                <span class="btn btn-outline" style="padding: 5px 10px; cursor: default;">Git/GitHub</span>
+                <span class="btn btn-outline" style="padding: 5px 10px; cursor: default;">Responsive Design</span>
+            </div>
+        </section>
+    </main>
+
+    <footer style="margin-top: 3rem; text-align: center;">
+        <a href="02-registration.html" class="btn">Next Project: Registration &rarr;</a>
+    </footer>
+</body>
+</html>

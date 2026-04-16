@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 04 | Movie Info Card</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .movie-card { display: flex; max-width: 800px; margin: 3rem auto; gap: 2rem; align-items: flex-start; }
+        .movie-poster { width: 300px; border-radius: 1rem; box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.5); overflow: hidden; }
+        .movie-poster img { width: 100%; display: block; }
+        .movie-details { flex: 1; }
+        .rating-badge { background: #fbbf24; color: black; padding: 0.2rem 0.6rem; border-radius: 0.5rem; font-weight: bold; font-size: 0.9rem; }
+        .meta-list { list-style: none; margin-left: 0; display: flex; gap: 1rem; font-size: 0.9rem; color: var(--text-muted); }
+        .synopsis { font-style: italic; margin-top: 1.5rem; }
+        .cast-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem; }
+        .tag { background: rgba(34, 211, 238, 0.1); color: var(--accent); padding: 0.2rem 0.6rem; border-radius: 1rem; font-size: 0.8rem; border: 1px solid var(--accent); }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="btn btn-outline" style="font-size: 0.8rem;">&larr; Back to Projects</a>
+        <h1>Movie Showcase</h1>
+        <p>Using media and layout elements to create a modern UI component.</p>
+    </header>
+
+    <main>
+        <div class="movie-card card">
+            <div class="movie-poster">
+                <!-- Use the placeholder generated earlier -->
+                <img src="../placeholder.png" alt="Inception Movie Poster">
+            </div>
+
+            <div class="movie-details">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                    <h2 style="margin: 0;">Inception</h2>
+                    <span class="rating-badge">8.8/10</span>
+                </div>
+                
+                <ul class="meta-list">
+                    <li>2010</li>
+                    <li>PG-13</li>
+                    <li>2h 28m</li>
+                    <li>Sci-Fi / Action</li>
+                </ul>
+
+                <p class="synopsis">"A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O."</p>
+
+                <h3>Directed by</h3>
+                <p>Christopher Nolan</p>
+
+                <h3>Starring</h3>
+                <div class="cast-tags">
+                    <span class="tag">Leonardo DiCaprio</span>
+                    <span class="tag">Joseph Gordon-Levitt</span>
+                    <span class="tag">Elliot Page</span>
+                    <span class="tag">Tom Hardy</span>
+                </div>
+
+                <div style="margin-top: 2rem; display: flex; gap: 1rem;">
+                    <button class="btn">Watch Now</button>
+                    <button class="btn btn-outline">+ Watchlist</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer style="margin-top: 3rem; text-align: center;">
+        <a href="03-pricing.html" class="btn btn-outline">&larr; Pricing Table</a>
+        <a href="05-blog.html" class="btn">Next: Semantic Blog &rarr;</a>
+    </footer>
+</body>
+</html>
